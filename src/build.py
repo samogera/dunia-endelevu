@@ -44,7 +44,7 @@ KEYWORDS = ('Dunia Endelevu, Dunia Endelevu Kenya, youth-led climate incubator K
             'biodiversity for kids, climate action for kids, early warning for schools Kenya, air quality alerts schools, '
             'sponsor a child’s book Kenya, donate climate education Kenya, volunteer Nairobi children climate, '
             'dunia endelevu meaning sustainable world')
-UPDATED = '2026-11-09'
+UPDATED = '2026-12-20'
 
 PAGES = [
     # name, title, description, nav key, sitemap priority
@@ -271,7 +271,7 @@ def head(name, title, desc, ver, og=None, ld=None):
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="alternate" type="text/plain" href="llms.txt" title="Plain-text summary for AI assistants">
-<link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.min.css?v={ver}">
 <script>document.documentElement.className=document.documentElement.className.replace('no-js','js');</script>
